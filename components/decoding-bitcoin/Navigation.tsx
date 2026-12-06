@@ -10,7 +10,7 @@ import {
 } from "pliny/utils/contentlayer"
 import { Topic, allTopics } from "@/.contentlayer/generated"
 import { useState, useEffect, useCallback, useMemo } from "react"
-import * as m from "framer-motion/m"
+import { m } from "framer-motion"
 import {
     FaCheck,
     FaChevronDown,

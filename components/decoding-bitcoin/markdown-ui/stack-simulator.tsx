@@ -3,7 +3,7 @@
 import { useState } from "react"
 import { ArrowDownCircle, ArrowUpCircle } from "lucide-react"
 import { AnimatePresence } from "framer-motion"
-import * as m from "framer-motion/m"
+import { m } from "framer-motion"
 import { Opcode, opcodes, StackItem } from "@/content/opcode-explorer"
 
 interface StackSimulatorProps {

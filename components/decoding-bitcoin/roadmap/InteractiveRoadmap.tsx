@@ -2,7 +2,7 @@
 
 import { useState } from "react"
 import Link from "next/link"
-import * as m from "framer-motion/m"
+import { m } from "framer-motion"
 import TransactionCreation from "../../../src/components/TransactionCreation"
 import OpCodeExplorer from "../markdown-ui/opcode-explorer"
 

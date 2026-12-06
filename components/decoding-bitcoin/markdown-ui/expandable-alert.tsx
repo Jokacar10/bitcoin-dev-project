@@ -9,7 +9,7 @@ import {
     CopyIcon,
     CheckIcon
 } from "lucide-react"
-import * as m from "framer-motion/m"
+import { m } from "framer-motion"
 import { AnimatePresence } from "framer-motion"
 import clsx from "clsx"
 

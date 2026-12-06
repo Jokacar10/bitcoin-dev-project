@@ -1,7 +1,7 @@
 "use client"
 
 import { opcodeData } from "@/content/opcode-explorer"
-import * as m from "framer-motion/m"
+import { m } from "framer-motion"
 import {
     RewindIcon,
     PauseIcon,

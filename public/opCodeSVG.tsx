@@ -1,4 +1,4 @@
-import * as m from "framer-motion/m"
+import { m } from "framer-motion"
 import React from "react"
 
 interface OpcodeSVGProps extends React.ComponentPropsWithoutRef<"svg"> {

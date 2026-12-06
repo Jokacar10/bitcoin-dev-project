@@ -1,5 +1,5 @@
 "use client"
-import * as m from "framer-motion/m"
+import { m } from "framer-motion"
 import { AnimatePresence } from "framer-motion"
 import { useState } from "react"
 

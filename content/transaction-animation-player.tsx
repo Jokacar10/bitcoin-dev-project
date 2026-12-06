@@ -2,7 +2,7 @@
 
 import React, { useEffect, useRef, useState, useCallback } from "react"
 import { PlayIcon, PauseIcon, FastForwardIcon, RewindIcon } from "lucide-react"
-import * as m from "framer-motion/m"
+import { m } from "framer-motion"
 
 interface SvgatorPlayer {
     ready: (callback: () => void) => void

@@ -3,7 +3,7 @@ import { useState, useEffect, useCallback } from "react"
 import * as bitcoin from "bitcoinjs-lib"
 import clsx from "clsx"
 import { Code, Hash, ArrowRight, Info } from "lucide-react"
-import * as m from "framer-motion/m"
+import { m } from "framer-motion"
 
 interface HashFunction {
     id: string

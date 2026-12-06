@@ -2,7 +2,7 @@
 
 import React, { useState } from "react"
 import { FaDiscord } from "react-icons/fa"
-import * as m from "framer-motion/m"
+import { m } from "framer-motion"
 
 const DiscordInvite: React.FC = () => {
     const [isHovered, setIsHovered] = useState(false)
