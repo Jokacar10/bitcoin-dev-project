@@ -1,6 +1,7 @@
 "use client"
 
 import { useState } from "react"
+import Link from "next/link"
 import * as m from "framer-motion/m"
 import TransactionCreation from "../../../src/components/TransactionCreation"
 import OpCodeExplorer from "../markdown-ui/opcode-explorer"
@@ -93,7 +94,7 @@ export default function InteractiveRoadmap() {
                     />
 
                     {/* Clickable rectangle at position 942, 535 */}
-                    <a
+                    <Link
                         href="/decoding/transaction-lifecycle"
                         className="absolute block transition-colors duration-300 hover:bg-orange-500/30"
                         style={{
@@ -180,7 +181,7 @@ export default function InteractiveRoadmap() {
                     </div>
 
                     {/* Link overlay to Inputs - Input Count route */}
-                    <a
+                    <Link
                         href="/decoding/inputs-inputcount"
                         className="absolute block bg-transparent hover:bg-orange-500/30 transition-colors"
                         style={{
@@ -207,7 +208,7 @@ export default function InteractiveRoadmap() {
                     />
 
                     {/* Additional clickable rectangle at position 345, 1893 */}
-                    <a
+                    <Link
                         href="/decoding/transaction-lifecycle"
                         className="absolute block transition-colors duration-300 hover:bg-orange-500/30"
                         style={{
@@ -221,7 +222,7 @@ export default function InteractiveRoadmap() {
                     />
 
                     {/* UTXO link rectangle at position 699.12, 1893 */}
-                    <a
+                    <Link
                         href="/decoding/utxo"
                         className="absolute block transition-colors duration-300 hover:bg-orange-500/30"
                         style={{
@@ -235,7 +236,7 @@ export default function InteractiveRoadmap() {
                     />
 
                     {/* Inputs-InputCount link rectangle at position 527.3, 1677.7 */}
-                    <a
+                    <Link
                         href="/decoding/inputs-inputcount"
                         className="absolute block transition-colors duration-300 hover:bg-orange-500/30"
                         style={{
