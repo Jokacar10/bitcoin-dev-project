@@ -3,7 +3,7 @@ import { useState, useCallback, useEffect } from "react"
 import * as bitcoin from "bitcoinjs-lib"
 import clsx from "clsx"
 import { Copy, Check, RefreshCw, Hash, Info, ArrowRight } from "lucide-react"
-import * as m from "framer-motion/m"
+import { m } from "framer-motion"
 import { AnimatePresence } from "framer-motion"
 import bs58 from "bs58"
 

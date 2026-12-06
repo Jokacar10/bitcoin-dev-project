@@ -1,5 +1,5 @@
 import dynamic from "next/dynamic"
-import * as m from "framer-motion/m"
+import { m } from "framer-motion"
 import { LazyMotion, domAnimation } from "framer-motion"
 import {
     collectQuestions,

@@ -4,7 +4,7 @@ import React, { useState, useEffect, useCallback } from "react"
 import * as bitcoin from "bitcoinjs-lib"
 import bs58 from "bs58"
 import { ArrowsRightLeftIcon } from "@heroicons/react/24/solid"
-import * as m from "framer-motion/m"
+import { m } from "framer-motion"
 import { AnimatePresence } from "framer-motion"
 
 interface P2SHEncoderProps {

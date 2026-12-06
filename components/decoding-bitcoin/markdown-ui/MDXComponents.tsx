@@ -5,6 +5,11 @@ import type { MDXComponents } from "mdx/types"
 import CustomLink from "./Link"
 import Image from "./Image"
 import SvgDisplay from "./script-visualizer/SvgDisplay"
+import {
+    ExerciseSelector,
+    PythonPlayground,
+    SandpackComponent
+} from "./no-ssr-components"
 
 const ScriptStackVisualizer = dynamic(
     () => import("./script-visualizer/scriptVisualizer")
@@ -25,14 +30,10 @@ const P2SHEncoder = dynamic(() => import("./address-encoder"))
 const OpcodeDataVisualizer = dynamic(() => import("./opcode-data-visualizer"))
 const OpCodeExplorer = dynamic(() => import("./opcode-explorer"))
 const MultisigAnimation = dynamic(() => import("./multisig-animation"))
-const SandpackComponent = dynamic(() => import("./sandpack"), { ssr: false })
 const Quiz = dynamic(() => import("./Quiz"))
 const StackSimulator = dynamic(() => import("./stack-simulator"))
 const CodeSnippet = dynamic(() => import("./code-snippet"))
 const ScriptBlock = dynamic(() => import("./script-block"))
-const ExerciseSelector = dynamic(() => import("./exercise-selector"), {
-    ssr: false
-})
 const Exercise = dynamic(() => import("./exercise"))
 const MailingListSignup = dynamic(() => import("./mailing-list-signup"))
 const BitcoinHistory = dynamic(() =>
@@ -58,9 +59,6 @@ const ByteTools = dynamic(() =>
 const InteractiveRoadmap = dynamic(
     () => import("../roadmap/InteractiveRoadmap")
 )
-const PythonPlayground = dynamic(() => import("./python-playground"), {
-    ssr: false
-})
 
 export const components: MDXComponents = {
     Image,

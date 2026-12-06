@@ -14,8 +14,7 @@
     margin: 0;
     border: 0;
     padding: 1rem 1rem 1rem 0.5rem;
-    font-family:
-        ui-monospace, "SF Mono", "Fira Code", Menlo, Consolas,
+    font-family: ui-monospace, "SF Mono", "Fira Code", Menlo, Consolas,
         "Liberation Mono", monospace;
     font-size: 13px;
     line-height: 1.6;
@@ -115,8 +114,7 @@
 
 .gutterInner {
     padding: 1rem 0.75rem 1rem 0;
-    font-family:
-        ui-monospace, "SF Mono", "Fira Code", Menlo, Consolas,
+    font-family: ui-monospace, "SF Mono", "Fira Code", Menlo, Consolas,
         "Liberation Mono", monospace;
     font-size: 13px;
     line-height: 1.6;

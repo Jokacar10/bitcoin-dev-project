@@ -1,6 +1,6 @@
 "use client"
 import React, { useState, useEffect, useCallback, useRef } from "react"
-import * as m from "framer-motion/m"
+import { m } from "framer-motion"
 import { AnimatePresence } from "framer-motion"
 
 interface Field {

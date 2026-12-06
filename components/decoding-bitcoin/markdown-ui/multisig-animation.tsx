@@ -1,7 +1,7 @@
 "use client"
 
 import React, { useState, useEffect, useRef } from "react"
-import * as m from "framer-motion/m"
+import { m } from "framer-motion"
 import {
     RefreshCw,
     Maximize2,

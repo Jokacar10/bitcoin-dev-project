@@ -1,6 +1,6 @@
 "use client"
 import { useState } from "react"
-import * as m from "framer-motion/m"
+import { m } from "framer-motion"
 import { AnimatePresence } from "framer-motion"
 import {
     Percent,

@@ -3,7 +3,7 @@
 import { useState } from "react"
 import Link from "next/link"
 import Image from "next/image"
-import * as m from "framer-motion/m"
+import { m } from "framer-motion"
 import { LazyMotion, domAnimation } from "framer-motion"
 import { HiUsers, HiClock, HiGlobe, HiArrowRight } from "react-icons/hi"
 import { FaDiscord, FaRocket } from "react-icons/fa"

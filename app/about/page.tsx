@@ -1,3 +1,4 @@
+import Link from "next/link"
 import { Wrapper } from "@/components/Wrapper"
 import { genPageMetadata } from "../seo"
 import { PhotoSlider } from "@/components/about/PhotoSlider"
@@ -59,12 +60,12 @@ export default function About() {
                                         resources and support for your bitcoin
                                         open source development journey. We are
                                         here to convince you to contribute to{" "}
-                                        <a
+                                        <Link
                                             className="text-orange hover:underline underline"
                                             href="/projects"
                                         >
                                             bitcoin open source projects
-                                        </a>
+                                        </Link>
                                         . We measure our success by action, not
                                         passive consumption of educational
                                         materials.

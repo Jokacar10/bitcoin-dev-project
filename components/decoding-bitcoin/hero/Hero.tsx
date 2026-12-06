@@ -12,7 +12,7 @@ import {
 import { allCoreContent, sortPosts } from "pliny/utils/contentlayer"
 import { allTopics } from "@/.contentlayer/generated"
 import { FaDiscord } from "react-icons/fa"
-import * as m from "framer-motion/m"
+import { m } from "framer-motion"
 
 import { Button } from "./Button"
 import blurOrangeImage from "@/public/images/topics-hero/blur-orange.webp"

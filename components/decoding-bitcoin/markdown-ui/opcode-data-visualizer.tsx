@@ -1,6 +1,6 @@
 "use client"
 import React, { useEffect, useRef, useState } from "react"
-import * as m from "framer-motion/m"
+import { m } from "framer-motion"
 import { OpcodeSVG } from "@/public/opCodeSVG"
 
 interface OpcodeInfo {
