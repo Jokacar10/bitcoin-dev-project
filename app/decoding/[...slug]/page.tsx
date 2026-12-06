@@ -21,9 +21,10 @@ type LayoutKey = keyof typeof layouts
 export async function generateMetadata({
     params
 }: {
-    params: { slug: string[] }
+    params: Promise<{ slug: string[] }>
 }) {
-    const slug = decodeURI(params.slug.join("/"))
+    const { slug: slugSegments } = await params
+    const slug = decodeURI(slugSegments.join("/"))
     const post = allTopics.find((p) => p.slug === slug)
     if (!post) return
 
@@ -67,8 +68,13 @@ export const generateStaticParams = async () => {
     return allTopics.map((p) => ({ slug: p.slug.split("/") }))
 }
 
-export default async function Page({ params }: { params: { slug: string[] } }) {
-    const slug = decodeURI(params.slug.join("/"))
+export default async function Page({
+    params
+}: {
+    params: Promise<{ slug: string[] }>
+}) {
+    const { slug: slugSegments } = await params
+    const slug = decodeURI(slugSegments.join("/"))
     const { prev, next, post, authorDetails, mainContent, jsonLd } =
         getTopicData(slug)
 
